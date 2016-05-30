@@ -1,0 +1,20 @@
+Welcome to the cinder-data wiki!
+
+Roadmap
+
+* Don't go any further without sorting out the docs
+** developers
+** api reference
+** user docs
+* pep8/flake8 checker for the ci build
+* save/update/delete functionality for models
+* redis cache
+* model relationships
+* server and client validation 
+* api adapters
+** json api
+** rest api
+** drf api
+* amqp model ingest to cache (with model event subscription with something like eventlet)
+* getting started blog/tutorial aka with all the Django plugins for creating a server as well as a client
+* website using GitHub pages - just a landing page really
