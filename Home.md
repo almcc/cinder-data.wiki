@@ -2,10 +2,10 @@ Welcome to the cinder-data wiki!
 
 Roadmap
 
-* Don't go any further without sorting out the docs
-    * developers
-    * api reference
-    * user docs
+* Don't go any further without sorting out the docs - done
+    * developers - done
+    * api reference - done
+    * user docs - done
 * pep8/flake8 checker for the ci build
 * save/update/delete functionality for models
 * cache expiry - the ability to save when a model should expire from the cache. 
