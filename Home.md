@@ -9,6 +9,7 @@ Roadmap
 * pep8/flake8 checker for the ci build
 * save/update/delete functionality for models
 * cache expiry - the ability to save when a model should expire from the cache. 
+* sort out case, i.e. can support camelCase and snake_case - And the serialisation between. 
 * redis cache
 * model relationships
 * server and client validation 
