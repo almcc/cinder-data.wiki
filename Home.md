@@ -14,7 +14,7 @@ Roadmap
 * redis cache
 * model relationships
 * server and client validation 
-    * api adapters
+    * api adapters - started as part of crud work. 
     * json api
     * rest api
     * drf api
