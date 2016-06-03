@@ -6,7 +6,9 @@ Roadmap
     * developers - done
     * api reference - done
     * user docs - done
-* pep8/flake8 checker for the ci build
+* pep8/flake8 checker for the ci build - done
+* model or record, pick one and stick with it
+* get, and post happen in the store at the minute, they should move to the adapter.
 * Start testing all version of python later than 2.7? - maybe 2.6. 
 * save/update/delete functionality for models
 * cache expiry - the ability to save when a model should expire from the cache. 
